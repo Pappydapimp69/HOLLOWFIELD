@@ -4,9 +4,9 @@ Baseline: v0.14. Target: v1.0. 8 milestones, 40 tasks.
 Goal: survival RPG with adaptive companion, persistent environment and interconnected progression, distinct from OD76.
 
 ## Foundation — v0.20
-- [ ] Separate input, simulation, rendering and persistence modules.
+- [x] Separate input, simulation, rendering and persistence modules. (4eda0dc)
 - [ ] Complete controller navigation across all menus.
-- [ ] Implement versioned saves, migration and recovery.
+- [x] Implement versioned saves, migration and recovery. (eef865f)
 - [ ] Create shared game-state and scene management.
 - [ ] Complete mobile and desktop interface scaling.
 
